@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5b7e8c0e-a07f-46b6-a61e-bb0450aec04b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Bluestock-IPO" beforeDir="false" afterPath="$PROJECT_DIR$/../Bluestock-IPO" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Todo/src/main/java/com/backend/Todo/controller/TodoController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Todo/src/main/java/com/backend/Todo/model/TodoItem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Todo/src/main/java/com/backend/Todo/repository/TodoRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Todo/src/main/java/com/backend/Todo/service/TodoService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../bluestock-ipo-webapp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/RetailSalesManagementSystemBackendApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/config/WebConfig.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/controllers/CustomerController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/controllers/ProductController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/controllers/SaleController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/dto/CustomerDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/dto/PagedResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/dto/ProductDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/dto/SaleDto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/dto/SaleFilterRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/entites/Customer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/entites/Product.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/entites/Sale.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/repositories/CustomerRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/repositories/ProductRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/repositories/SaleRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/services/CustomerService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/services/ProductService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/services/SaleService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/specs/SaleSpecifications.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/java/com/retailsales/specs/SpecificationBuilder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/main/resources/application.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../retail-backend/src/test/java/com/retailsales/RetailSalesManagementSystemBackendApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/build.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/settings.gradle" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/entities/Ticket.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/entities/Train.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/entities/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/localDb/Users.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/services/TrainService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/services/UserBookingService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/TicketBooking/src/main/java/org/ticket/util/UserServiceUtil.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/src/main/java/com/example/ticketBooking/entities/Ticket.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/src/main/java/com/example/ticketBooking/entities/Train.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/src/main/java/com/example/ticketBooking/entities/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/src/main/java/com/example/ticketBooking/service/TrainService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ticketBooking/src/main/java/com/example/ticketBooking/service/UserBookingService.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/home/krishnapatidar458/Workspace/AwsS3Application" value="3FUXpWVUvnPAoFzxVtAg4i84zfZ" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "krishnapatidar458"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:krishnapatidar458/TicketBooking.git",
+    "accountId": "b7e2ac7b-4522-432e-9bec-bf0635718cef"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1843419393438415" />
+      <entry key="MS500" value="2.025781170854329" />
+      <entry key="S2" value="4.5935712187419275" />
+      <entry key="S5" value="7.821454543801621" />
+      <entry key="S10" value="11.277667733049025" />
+      <entry key="S30" value="16.08924320217794" />
+      <entry key="S60" value="18.028171611880808" />
+      <entry key="M2" value="20.1522666903314" />
+      <entry key="M5" value="26.585693367225407" />
+      <entry key="M10" value="34.799821736279895" />
+      <entry key="M15" value="39.70348631447798" />
+      <entry key="M30" value="46.621669312240286" />
+      <entry key="H1" value="53.26004105362505" />
+      <entry key="H2" value="64.17087527194052" />
+      <entry key="H4" value="81.20192480600159" />
+      <entry key="D1" value="140.5634276963938" />
+      <entry key="W1" value="166.68686881421988" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="2.8785734606245655E-254" />
+      <entry key="M2" value="5.199507176823032E-127" />
+      <entry key="M5" value="1.3564169600359584E-50" />
+      <entry key="M10" value="4.227785832581374E-25" />
+      <entry key="M15" value="1.3855030331560122E-16" />
+      <entry key="M30" value="5.0093879148073525E-8" />
+      <entry key="H1" value="0.001060068088021469" />
+      <entry key="H2" value="0.17222058889864283" />
+      <entry key="H4" value="2.3765888721127397" />
+      <entry key="D1" value="22.707759388048448" />
+      <entry key="W1" value="33.69946111797946" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1379335665165211" />
+      <entry key="MS500" value="2.0048502996622086" />
+      <entry key="S2" value="4.579197852536642" />
+      <entry key="S5" value="7.810735694275556" />
+      <entry key="S10" value="11.269277854618375" />
+      <entry key="S30" value="16.084950539527284" />
+      <entry key="S60" value="18.025723645162035" />
+      <entry key="M2" value="20.15089191761685" />
+      <entry key="M5" value="26.584955704583557" />
+      <entry key="M10" value="34.799328809304875" />
+      <entry key="M15" value="39.703107915175764" />
+      <entry key="M30" value="46.62144515850506" />
+      <entry key="H1" value="53.26097298901944" />
+      <entry key="H2" value="64.34293360443075" />
+      <entry key="H4" value="83.5778486217443" />
+      <entry key="D1" value="163.2701786065383" />
+      <entry key="W1" value="200.38611650614445" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3FUXpWVUvnPAoFzxVtAg4i84zfZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AwsS3Application.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.AwsS3Application.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/krishnapatidar458/Desktop/Bajaj",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.build.tools.auto.reload": "ALL",
+    "settings.editor.selected.configurable": "com.github.copilot.settings.completions.CompletionsConfigurable"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5b7e8c0e-a07f-46b6-a61e-bb0450aec04b" name="Changes" comment="" />
+      <created>1782130806789</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782130806789</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

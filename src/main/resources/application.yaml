@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: AwsS3Application
+
+
+aws:
+    s3:
+      bucketName:
+      accessKeyId:
+      secretAccessKey:
+      region:
